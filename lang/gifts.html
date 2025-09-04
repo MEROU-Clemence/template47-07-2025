@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="{{CurrentLang.IsoLang}}" culture="{{CurrentLang.CultureLang}}">
+<head>
+    <title>{{ResourcesTemplate.GiftsTitle}} - {{CustomTitle}} - {{City}} - {{Country}}</title>
+    <meta name="description" content="{{ResourcesTemplate.GiftsTitle}}">
+    {{>CommonMetaTags}}
+    <link rel="canonical" href="{{UrlGifts}}" />
+    <meta property="og:url" content="{{UrlGifts}}" />
+    <meta property="og:title" content="{{ResourcesTemplate.GiftsTitle}}" />
+    <meta property="og:image" content="{{#Photos.0}}{{UrlMedias}}/crop-300x200/{{IdMedia}}/{{FileNamePhoto}}{{/Photos.0}}" />
+    <meta property="og:description" content="{{ResourcesTemplate.GiftsTitle}}" />
+    {{>FaviconTags}}
+    {{>CommonStylesheets}}
+    {{#HasBookingActivated}}{{>ScriptCalendarClick}}{{/HasBookingActivated}}
+</head>
+<body>
+    {{{ScriptAnalytics}}}
+    {{{GoogleTagManagerBody}}}
+    {{>Header}}
+
+    <main>
+        <!-- SECTION BANNER -->
+        <section class="section-banner-contain">
+            <div class="section-banner">
+                <div class="content-section">
+
+                    <h1>{{ResourcesTemplate.PleasureOffer}}</h1>
+
+                </div>
+            </div>
+        </section>
+
+        {{#HasBookingActivated}}
+        {{#HasGiftVouchersActivated}}
+        <!-- SECTION CHEQUES CADEAUX -->
+        <section class="section section-vouchers">
+            <div class="content-section">
+
+                <h2>{{ResourcesTemplate.OfferGiftVoucher}}</h2>
+
+                <div class="prices-and-vouchers">
+                    <div class="all-prices-vouchers">
+                        {{#GiftVouchers}}
+                        <a id="#voucher-{{Id}}" href="#voucher-{{Id}}" class="voucher-link">{{AmountGiftVoucher}}{{CurrencySymbol}}</a>
+                        {{/GiftVouchers}}
+                    </div>
+
+                    <div class="owl-carousel owl-theme slider-vouchers">
+                        {{#GiftVouchers}}
+                        <div id="voucher-{{Id}}" class="presta-contain-special-offers presta-contain-voucher">
+                            <div class="title-price-and-avaiability">
+                                <h3>{{ResourcesTemplate.GiftVoucher}}</h3>
+
+                                <div class="avaiability-and-price-giftcard">
+                                    <div class="duration-bloc-gift">
+                                        {{#DurationGiftVoucher}}
+                                        <span class="date-os">{{ResourcesTemplate.Valid}} </span>
+                                        <span class="date-os">{{DurationGiftVoucher}} {{ResourcesTemplate.month}}</span>
+                                        {{/DurationGiftVoucher}}
+
+                                        {{^DurationGiftVoucher}}
+
+                                        {{#DateFromGiftVoucherString}}
+                                        <span class="date-os">{{ResourcesTemplate.Valid}} </span>
+                                        <span class="date-os lowercase">{{ResourcesTemplate.DateFrom}} </span>
+                                        <span class="date-os">{{DateFromGiftVoucherString}}</span>
+                                        <span class="date-os">{{ResourcesTemplate.DateTo}} </span>
+                                        {{/DateFromGiftVoucherString}}
+
+                                        {{^DateFromGiftVoucherString}}
+                                        {{#DateToGiftVoucherString}}
+                                        <span class="date-os">{{ResourcesTemplate.Valid}} </span>
+                                        <span class="date-os lowercase">{{ResourcesTemplate.DateUntil}} </span>
+                                        {{/DateToGiftVoucherString}}
+                                        {{/DateFromGiftVoucherString}}
+
+                                        {{#DateToGiftVoucherString}}
+                                        <span class="date-os">{{DateToGiftVoucherString}}</span>
+                                        {{/DateToGiftVoucherString}}
+
+                                        {{/DurationGiftVoucher}}
+                                    </div>
+
+                                    <span class="gift-amount">{{AmountGiftVoucher}}{{CurrencySymbol}}</span>
+                                </div>
+                            </div>
+
+                            <img class="bg-img" src="{{#PhotoGiftVoucher}}{{UrlMedias}}/crop-800x600/{{IdMedia}}/{{FileNamePhoto}}{{/PhotoGiftVoucher}}{{^PhotoGiftVoucher}}https://static.elloha.com/webgen/img/giftcard.jpg{{/PhotoGiftVoucher}}" alt="{{NamePhoto}}-giftvoucher">
+
+                            <a class="resa-special-offer" href="{{{UrlBECustom}}}/Search/Index/{{IdPubBe}}?idoi={{IdOi}}&searchFirstAvailableDates=1&culture={{CurrentLang.CultureLang}}&forcedTemplate={{UrlTemplateBE}}" itemprop="url">
+                                <div class="line-resa"></div>
+
+                                <div>{{ResourcesTemplate.Buy}}</div>
+                            </a>
+                        </div>
+                        {{/GiftVouchers}}
+                    </div>
+                </div>
+
+                <div class="before-after">
+                    <span>{{ResourcesTemplate.Before}}</span>
+
+                    <span>{{ResourcesTemplate.After}}</span>
+                </div>
+
+            </div>
+        </section>
+        {{/HasGiftVouchersActivated}}
+        {{/HasBookingActivated}}
+
+        {{#HasBookingActivated}}
+        {{#HasGiftCardsActivated}}
+        <!-- SECTION CARTES CADEAUX -->
+        <section class="section section-giftcards">
+            <div class="content-section">
+
+                <h2>{{ResourcesTemplate.GiftCardOffer}}</h2>
+
+                <div class="owl-carousel owl-theme slider-giftcards">
+                    {{#GiftCards}}
+                    <div class="presta-contain-special-offers">
+                        <div class="title-price-and-avaiability">
+                            <h3>{{ResourcesTemplate.GiftCardSolo}}</h3>
+
+                            <div class="avaiability-and-price-giftcard">
+                                <div class="duration-bloc-gift">
+                                    {{#DurationGiftCard}}
+                                    <span class="date-os">{{ResourcesTemplate.Valid}} </span>
+                                    <span class="date-os">{{DurationGiftCard}} {{ResourcesTemplate.month}}</span>
+                                    {{/DurationGiftCard}}
+
+                                    {{^DurationGiftCard}}
+
+                                    {{#DateFromGiftCardString}}
+                                    <span class="date-os">{{ResourcesTemplate.Valid}} </span>
+                                    <span class="date-os lowercase">{{ResourcesTemplate.DateFrom}} </span>
+                                    <span class="date-os">{{DateFromGiftCardString}}</span>
+                                    <span class="date-os">{{ResourcesTemplate.DateTo}} </span>
+                                    {{/DateFromGiftCardString}}
+
+                                    {{^DateFromGiftCardString}}
+                                    {{#DateToGiftCardString}}
+                                    <span class="date-os">{{ResourcesTemplate.Valid}} </span>
+                                    <span class="date-os lowercase">{{ResourcesTemplate.DateUntil}} </span>
+                                    {{/DateToGiftCardString}}
+                                    {{/DateFromGiftCardString}}
+
+                                    {{#DateToGiftCardString}}
+                                    <span class="date-os">{{DateToGiftCardString}}</span>
+                                    {{/DateToGiftCardString}}
+
+                                    {{/DurationGiftCard}}
+                                </div>
+
+                                <span class="gift-amount">{{AmountGiftCard}}{{CurrencySymbol}}</span>
+                            </div>
+                        </div>
+
+                        <img class="bg-img" src="{{#PhotoGiftCard}}{{UrlMedias}}/crop-800x600/{{IdMedia}}/{{FileNamePhoto}}{{/PhotoGiftCard}}{{^PhotoGiftCard}}https://static.elloha.com/webgen/img/giftcard.jpg{{/PhotoGiftCard}}" alt="{{NamePhoto}}-giftcard">
+
+                        <a class="resa-special-offer" href="{{{UrlBECustom}}}/Search/Index/{{IdPubBe}}?idoi={{IdOi}}&searchFirstAvailableDates=1&culture={{CurrentLang.CultureLang}}&forcedTemplate={{UrlTemplateBE}}" itemprop="url">
+                            <div class="line-resa"></div>
+
+                            <div>{{ResourcesTemplate.Buy}}</div>
+                        </a>
+                    </div>
+                    {{/GiftCards}}
+                </div>
+
+                <div class="before-after">
+                    <span>{{ResourcesTemplate.Before}}</span>
+
+                    <span>{{ResourcesTemplate.After}}</span>
+                </div>
+
+            </div>
+        </section>
+        {{/HasGiftCardsActivated}}
+        {{/HasBookingActivated}}
+    </main>
+
+    {{>Footer}}
+    {{>CommonScripts}}
+    
+</body>
+</html>

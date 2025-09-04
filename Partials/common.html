@@ -1,0 +1,418 @@
+{{< CommonMetaTags}}
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta id="Meta-lang" http-equiv="content-language" content="{{CurrentLang.IsoLang}}" data-date-format="{{JsDateFormatForBe}}">
+{{{PixelFacebook}}}
+{{{OtherScripts}}}
+{{{GoogleTagManagerHead}}}
+{{/CommonMetaTags}}
+
+{{< FaviconTags}}
+<link rel="shortcut icon" type="image/x-icon" href="{{Url}}/{{FaviconName}}" />
+{{/FaviconTags}}
+
+{{< CommonStylesheets}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="{{TitlePoliceImportUrl}}" rel="stylesheet">
+<link href="{{TextPoliceImportUrl}}" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@flaticon/flaticon-uicons/css/all/all.css">
+<link rel="stylesheet" type="text/css" href="https://static.elloha.com/webgen/css/line-awesome/line-awesome.min.css">
+<link rel="stylesheet" type="text/css" href="https://static.elloha.com/webgen/css/font-awesome.min.css">
+<link rel="stylesheet" type="text/css" href="https://static.elloha.com/webgen/css/fa-brands.min.css">
+<link rel="stylesheet" type="text/css" href="https://static.elloha.com/webgen/css/jquery-ui.min.css">
+<link rel="stylesheet" type="text/css" href="https://static.elloha.com/webgen/css/bootstrap/bootstrap-min.css">
+<link rel="stylesheet" type="text/css" href="https://static.elloha.com/webgen/css/owl.carousel.2.3.4.min.css">
+<link rel="stylesheet" type="text/css" href="https://static.elloha.com/webgen/css/owl.theme.default.2.3.4.min.css">
+<link rel="stylesheet" type="text/css" href="https://static.elloha.com/webgen/css/jquery-ui.min.css">
+<link rel="stylesheet" type="text/css" href="https://static.elloha.com/webgen/css/lightgallery.min.css">
+<link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/3.0.5/daterangepicker.css">
+<link rel="stylesheet" type="text/css" href="{{Url}}/css/common.min.css?v={{TemplateName}}_{{CacheVar}}">
+<link rel="stylesheet" type="text/css" href="{{Url}}/css/elloha-template-47.min.css?v={{TemplateName}}_{{CacheVar}}">
+<link rel="stylesheet" type="text/css" href="{{Url}}/css/custom.css?v={{TemplateName}}_{{CacheVar}}">
+{{/CommonStylesheets}}
+
+{{< CommonScripts}}
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/jquery-2.2.4.min.js"></script>
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/plugins.min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/bootstrap/bootstrap-min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/owl.carousel.2.3.4.min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/mandrill/mandrill.min.js"></script>
+<script src="https://cdn.apple-mapkit.com/mk/5.x.x/mapkit.core.js" crossorigin async data-callback="initMapKit" data-libraries="map" data-initial-token="{{TokenMapKit}}"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/skycons.min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/lightgallery-all.min.js"></script>
+<script type="text/javascript" src="{{Url}}/js/config.js?v={{Template}}_{{CacheVar}}"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/jquery.countdown.min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/jquery.fittext.min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/jquery.validate.min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/jquery.ebcaptcha.min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/masonry.pkgd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/moment.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/3.0.5/daterangepicker.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-modal/0.9.1/jquery.modal.min.js"></script>
+<script type="text/javascript" src="{{Url}}/js/common.min.js"></script>
+<script type="text/javascript" src="{{Url}}/js/elloha-template-47.min.js"></script>
+<script type="text/javascript" src="https://static.elloha.com/webgen/js/newcookieconsent.min.js"></script>
+<script src="https://js.hcaptcha.com/1/api.js"></script>
+{{/CommonScripts}}
+
+{{< ScriptCalendarClick}}
+<script>
+    var onAvailableDateSelect = function () {
+        var dpWidget = window.widgetDatePicker["ConstellationWidgetContainerBE"];
+
+        if (dpWidget === null || dpWidget === undefined) {
+            return;
+        }
+
+        dpWidget.setDate(this.getMoment()._d);
+        $('#ConstellationWidgetContainerBE #BtnLaunchBooking').trigger('click');
+    };
+</script>
+{{/ScriptCalendarClick}}
+
+{{< Header}}
+<header>
+    <div class="first-nav">
+        <div class="logo-and-meteo">
+            <div class="logo logo-w">
+                <a class="logo-top {{^HasLogo}}logo-text{{/HasLogo}}" href="{{UrlRoot}}">
+                    {{#HasLogo}}<img class="logo-header" src="{{LogoUrl}}" alt="{{CustomTitle}}">{{/HasLogo}}
+                    {{^HasLogo}}<span class="title">{{CustomTitle}}</span>{{/HasLogo}}
+                </a>
+            </div>
+
+            <!-- SECTION METEO -->
+            <div class="section-meteo-menu section-meteo-desk">
+                <canvas id="WeatherCcIcon" data="{{CurrentWeather.WeatherIcon}}" class="weather-icon"></canvas>
+
+                <div class="temperature-and-city">
+                    {{CurrentWeather.WeatherTemperature}}°{{CurrentLang.TemperatureUnit}} {{ResourcesTemplate.At}} {{City}}
+                </div>
+            </div>
+        </div>
+
+        <div class="contacts-lang-and-menu">
+            <div class="contacts-and-menu-desk">
+                <div class="contacts-and-lang">
+                    {{#HasWhatsappWidgetActivated}}
+                    <a class="contacts-header" href="tel:{{WhatsappUrl}}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
+                            <path d="M8.00001 0C12.4184 0 16 3.80545 16 8.49999C16 13.1945 12.4184 17 8.00001 17C6.58621 17.0026 5.19727 16.605 3.97601 15.8482L0.00321236 17L1.08481 12.7772C0.371979 11.4792 -0.0024653 10.0028 1.22149e-05 8.49999C1.22149e-05 3.80545 3.58161 0 8.00001 0ZM5.27361 4.505L5.11361 4.5118C5.01016 4.51937 4.90909 4.54824 4.81601 4.5968C4.72927 4.64908 4.65006 4.71435 4.58081 4.7906C4.48481 4.88665 4.43041 4.96995 4.37201 5.0507C4.07611 5.45946 3.91679 5.96131 3.91921 6.47699C3.92081 6.89349 4.02321 7.29894 4.18321 7.67804C4.51041 8.44474 5.04881 9.25649 5.75921 10.0087C5.93041 10.1898 6.09841 10.3717 6.27921 10.5408C7.16195 11.3665 8.21383 11.962 9.3512 12.2799L9.8056 12.3539C9.9536 12.3624 10.1016 12.3505 10.2504 12.3428C10.4834 12.3298 10.7108 12.2628 10.9168 12.1465C11.0215 12.089 11.1237 12.0266 11.2232 11.9595C11.2232 11.9595 11.2571 11.9351 11.3232 11.883C11.4312 11.798 11.4976 11.7376 11.5872 11.6382C11.6544 11.5645 11.7104 11.479 11.7552 11.3815C11.8176 11.2429 11.88 10.9786 11.9056 10.7584C11.9248 10.5901 11.9192 10.4983 11.9168 10.4414C11.9136 10.3504 11.8424 10.2561 11.7648 10.2161L11.2992 9.99429C11.2992 9.99429 10.6032 9.67214 10.1776 9.46644C10.1331 9.44584 10.0853 9.43403 10.0368 9.43159C9.98206 9.42551 9.92673 9.432 9.87455 9.45062C9.82238 9.46925 9.77458 9.49957 9.7344 9.53954C9.7304 9.53784 9.6768 9.58629 9.0984 10.3309C9.06521 10.3783 9.01948 10.4141 8.96705 10.4338C8.91462 10.4535 8.85786 10.4561 8.804 10.4414C8.75187 10.4266 8.7008 10.4079 8.65121 10.3853C8.552 10.3411 8.5176 10.3241 8.4496 10.2935C7.9903 10.0809 7.56516 9.79325 7.18961 9.44094C7.08881 9.34744 6.99521 9.24544 6.89921 9.14684C6.5845 8.82657 6.31021 8.46428 6.08321 8.06904L6.03601 7.98829C6.00262 7.93372 5.97524 7.87526 5.95441 7.81404C5.92401 7.68909 6.00321 7.58879 6.00321 7.58879C6.00321 7.58879 6.19761 7.36269 6.28801 7.24029C6.37601 7.12129 6.45041 7.0057 6.49841 6.92325C6.59281 6.76175 6.62241 6.596 6.57281 6.46765C6.34881 5.88625 6.11734 5.30796 5.87841 4.7328C5.83121 4.6189 5.69121 4.5373 5.56401 4.52115C5.52081 4.51548 5.47761 4.51095 5.43441 4.50755C5.32699 4.501 5.21928 4.50214 5.11201 4.51095L5.27361 4.505Z" fill="var(--color-link)" />
+                        </svg>
+                    </a>
+                    {{/HasWhatsappWidgetActivated}}
+
+                    {{#HasPhoneNumberActivated}}
+                    <a class="contacts-header" href="tel:{{PhoneNumber}}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="17" viewBox="0 0 15 17" fill="none">
+                            <path d="M15 13.1364C15 13.3409 14.9645 13.608 14.8935 13.9375C14.8224 14.267 14.7479 14.5265 14.6697 14.7159C14.5206 15.0947 14.0874 15.4962 13.37 15.9205C12.7024 16.3068 12.0419 16.5 11.3885 16.5C11.1967 16.5 11.0085 16.4867 10.8239 16.4602C10.6392 16.4337 10.435 16.3864 10.2113 16.3182C9.98757 16.25 9.82067 16.1951 9.71058 16.1534C9.6005 16.1117 9.40341 16.0341 9.11932 15.9205C8.83523 15.8068 8.66122 15.7386 8.5973 15.7159C7.90128 15.4508 7.27983 15.1364 6.73295 14.7727C5.83097 14.1742 4.89347 13.3561 3.92045 12.3182C2.94744 11.2803 2.1804 10.2803 1.61932 9.31818C1.27841 8.73485 0.983664 8.07197 0.735085 7.32955C0.713778 7.26136 0.649858 7.07576 0.543324 6.77273C0.436789 6.4697 0.363991 6.25947 0.324929 6.14205C0.285866 6.02462 0.234375 5.84659 0.170454 5.60795C0.106534 5.36932 0.0621446 5.15152 0.0372867 4.95455C0.0124287 4.75758 -2.25706e-07 4.55682 -2.14326e-07 4.35227C-1.75549e-07 3.6553 0.181108 2.95076 0.543324 2.23864C0.941051 1.47348 1.31747 1.01136 1.67259 0.852273C1.85014 0.76894 2.09339 0.689394 2.40234 0.613637C2.71129 0.537879 2.96165 0.5 3.15341 0.5C3.25284 0.5 3.32741 0.511364 3.37713 0.534091C3.50497 0.579546 3.69318 0.867425 3.94176 1.39773C4.01989 1.54167 4.12642 1.74621 4.26136 2.01136C4.39631 2.27652 4.5206 2.51705 4.63423 2.73295C4.74787 2.94886 4.85795 3.15152 4.96449 3.34091C4.9858 3.37121 5.04794 3.46591 5.15092 3.625C5.25391 3.78409 5.33026 3.91856 5.37997 4.02841C5.42969 4.13826 5.45455 4.24621 5.45455 4.35227C5.45455 4.50379 5.35334 4.69318 5.15092 4.92046C4.94851 5.14773 4.72834 5.35606 4.49041 5.54546C4.25249 5.73485 4.03231 5.93561 3.8299 6.14773C3.62749 6.35985 3.52628 6.53409 3.52628 6.67046C3.52628 6.73864 3.54403 6.82386 3.57955 6.92614C3.61506 7.02841 3.64524 7.10606 3.6701 7.15909C3.69496 7.21212 3.74467 7.30303 3.81925 7.43182C3.89382 7.56061 3.93466 7.63258 3.94176 7.64773C4.48153 8.68561 5.09943 9.57576 5.79545 10.3182C6.49148 11.0606 7.32599 11.7197 8.29901 12.2955C8.31321 12.303 8.38068 12.3466 8.50142 12.4261C8.62216 12.5057 8.70739 12.5587 8.7571 12.5852C8.80682 12.6117 8.87962 12.6439 8.9755 12.6818C9.07138 12.7197 9.15128 12.7386 9.2152 12.7386C9.34304 12.7386 9.50639 12.6307 9.70526 12.4148C9.90412 12.1989 10.0923 11.964 10.2699 11.7102C10.4474 11.4564 10.6428 11.2216 10.8558 11.0057C11.0689 10.7898 11.2464 10.6818 11.3885 10.6818C11.4879 10.6818 11.5891 10.7083 11.6921 10.7614C11.7951 10.8144 11.9212 10.8958 12.0703 11.0057C12.2195 11.1155 12.3082 11.1818 12.3366 11.2045C12.5142 11.3182 12.7042 11.4356 12.9066 11.5568C13.109 11.678 13.3345 11.8106 13.5831 11.9545C13.8317 12.0985 14.0234 12.2121 14.1584 12.2955C14.6555 12.5606 14.9254 12.7614 14.968 12.8977C14.9893 12.9508 15 13.0303 15 13.1364Z" fill="var(--color-link)" />
+                        </svg>
+                    </a>
+                    {{/HasPhoneNumberActivated}}
+
+                    {{#HasOtherLangs}}
+                    <div class="dropdown languages">
+                        <div class="dropdown-div" data-toggle="dropdown">
+                            <div class="current-lang">{{CurrentLang.IsoLang}}</div>
+                            <i class="las la-angle-down"></i>
+                        </div>
+                        <ul class="dropdown-menu">
+                            {{#Langs}}
+                            <li><a href="{{UrlLang}}" lang="{{IsoLang}}"><div class="flag">{{IsoLang}}</div></a></li>
+                            {{/Langs}}
+                        </ul>
+                    </div>
+                    {{/HasOtherLangs}}
+                </div>
+
+                <div class="menu-desk">
+                    <div class="appear-menu-1">
+                        <a href="{{UrlRoot}}">{{ResourcesTemplate.pageMenuTitle_home}}</a>
+                    </div>
+
+                    <div class="appear-menu-1">
+                        <a href="{{UrlContact}}">{{ResourcesTemplate.Contact}}</a>
+                    </div>
+
+                    {{#HasBookingActivated}}
+                    <div class="appear-menu-1">
+                        <a href="{{UrlOnlineBooking}}">{{ResourcesTemplate.Book}}</a>
+                    </div>
+                    {{/HasBookingActivated}}
+                </div>
+            </div>
+
+            <div class="navbar-toggler">
+                <div class="btn-menu">{{ResourcesTemplate.Menu}}</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mobile-nav-contain">
+        <div class="mobile-nav">
+            <div class="meteo-and-btn-close">
+                <!-- SECTION METEO -->
+                <div class="section-meteo-menu section-meteo-menu-mobile">
+                    <canvas id="WeatherCcIcon" data="{{CurrentWeather.WeatherIcon}}" class="weather-icon"></canvas>
+
+                    <div class="temperature-and-city">
+                        {{CurrentWeather.WeatherTemperature}}°{{CurrentLang.TemperatureUnit}} {{ResourcesTemplate.At}} {{City}}
+                    </div>
+                </div>
+
+                <div class="contacts-lang-and-btn-close">
+                    {{#HasWhatsappWidgetActivated}}
+                    <a class="contacts-header" href="tel:{{WhatsappUrl}}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
+                            <path d="M8.00001 0C12.4184 0 16 3.80545 16 8.49999C16 13.1945 12.4184 17 8.00001 17C6.58621 17.0026 5.19727 16.605 3.97601 15.8482L0.00321236 17L1.08481 12.7772C0.371979 11.4792 -0.0024653 10.0028 1.22149e-05 8.49999C1.22149e-05 3.80545 3.58161 0 8.00001 0ZM5.27361 4.505L5.11361 4.5118C5.01016 4.51937 4.90909 4.54824 4.81601 4.5968C4.72927 4.64908 4.65006 4.71435 4.58081 4.7906C4.48481 4.88665 4.43041 4.96995 4.37201 5.0507C4.07611 5.45946 3.91679 5.96131 3.91921 6.47699C3.92081 6.89349 4.02321 7.29894 4.18321 7.67804C4.51041 8.44474 5.04881 9.25649 5.75921 10.0087C5.93041 10.1898 6.09841 10.3717 6.27921 10.5408C7.16195 11.3665 8.21383 11.962 9.3512 12.2799L9.8056 12.3539C9.9536 12.3624 10.1016 12.3505 10.2504 12.3428C10.4834 12.3298 10.7108 12.2628 10.9168 12.1465C11.0215 12.089 11.1237 12.0266 11.2232 11.9595C11.2232 11.9595 11.2571 11.9351 11.3232 11.883C11.4312 11.798 11.4976 11.7376 11.5872 11.6382C11.6544 11.5645 11.7104 11.479 11.7552 11.3815C11.8176 11.2429 11.88 10.9786 11.9056 10.7584C11.9248 10.5901 11.9192 10.4983 11.9168 10.4414C11.9136 10.3504 11.8424 10.2561 11.7648 10.2161L11.2992 9.99429C11.2992 9.99429 10.6032 9.67214 10.1776 9.46644C10.1331 9.44584 10.0853 9.43403 10.0368 9.43159C9.98206 9.42551 9.92673 9.432 9.87455 9.45062C9.82238 9.46925 9.77458 9.49957 9.7344 9.53954C9.7304 9.53784 9.6768 9.58629 9.0984 10.3309C9.06521 10.3783 9.01948 10.4141 8.96705 10.4338C8.91462 10.4535 8.85786 10.4561 8.804 10.4414C8.75187 10.4266 8.7008 10.4079 8.65121 10.3853C8.552 10.3411 8.5176 10.3241 8.4496 10.2935C7.9903 10.0809 7.56516 9.79325 7.18961 9.44094C7.08881 9.34744 6.99521 9.24544 6.89921 9.14684C6.5845 8.82657 6.31021 8.46428 6.08321 8.06904L6.03601 7.98829C6.00262 7.93372 5.97524 7.87526 5.95441 7.81404C5.92401 7.68909 6.00321 7.58879 6.00321 7.58879C6.00321 7.58879 6.19761 7.36269 6.28801 7.24029C6.37601 7.12129 6.45041 7.0057 6.49841 6.92325C6.59281 6.76175 6.62241 6.596 6.57281 6.46765C6.34881 5.88625 6.11734 5.30796 5.87841 4.7328C5.83121 4.6189 5.69121 4.5373 5.56401 4.52115C5.52081 4.51548 5.47761 4.51095 5.43441 4.50755C5.32699 4.501 5.21928 4.50214 5.11201 4.51095L5.27361 4.505Z" fill="var(--color-text-white)" />
+                        </svg>
+                    </a>
+                    {{/HasWhatsappWidgetActivated}}
+
+                    {{#HasPhoneNumberActivated}}
+                    <a class="contacts-header" href="tel:{{PhoneNumber}}">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="17" viewBox="0 0 15 17" fill="none">
+                            <path d="M15 13.1364C15 13.3409 14.9645 13.608 14.8935 13.9375C14.8224 14.267 14.7479 14.5265 14.6697 14.7159C14.5206 15.0947 14.0874 15.4962 13.37 15.9205C12.7024 16.3068 12.0419 16.5 11.3885 16.5C11.1967 16.5 11.0085 16.4867 10.8239 16.4602C10.6392 16.4337 10.435 16.3864 10.2113 16.3182C9.98757 16.25 9.82067 16.1951 9.71058 16.1534C9.6005 16.1117 9.40341 16.0341 9.11932 15.9205C8.83523 15.8068 8.66122 15.7386 8.5973 15.7159C7.90128 15.4508 7.27983 15.1364 6.73295 14.7727C5.83097 14.1742 4.89347 13.3561 3.92045 12.3182C2.94744 11.2803 2.1804 10.2803 1.61932 9.31818C1.27841 8.73485 0.983664 8.07197 0.735085 7.32955C0.713778 7.26136 0.649858 7.07576 0.543324 6.77273C0.436789 6.4697 0.363991 6.25947 0.324929 6.14205C0.285866 6.02462 0.234375 5.84659 0.170454 5.60795C0.106534 5.36932 0.0621446 5.15152 0.0372867 4.95455C0.0124287 4.75758 -2.25706e-07 4.55682 -2.14326e-07 4.35227C-1.75549e-07 3.6553 0.181108 2.95076 0.543324 2.23864C0.941051 1.47348 1.31747 1.01136 1.67259 0.852273C1.85014 0.76894 2.09339 0.689394 2.40234 0.613637C2.71129 0.537879 2.96165 0.5 3.15341 0.5C3.25284 0.5 3.32741 0.511364 3.37713 0.534091C3.50497 0.579546 3.69318 0.867425 3.94176 1.39773C4.01989 1.54167 4.12642 1.74621 4.26136 2.01136C4.39631 2.27652 4.5206 2.51705 4.63423 2.73295C4.74787 2.94886 4.85795 3.15152 4.96449 3.34091C4.9858 3.37121 5.04794 3.46591 5.15092 3.625C5.25391 3.78409 5.33026 3.91856 5.37997 4.02841C5.42969 4.13826 5.45455 4.24621 5.45455 4.35227C5.45455 4.50379 5.35334 4.69318 5.15092 4.92046C4.94851 5.14773 4.72834 5.35606 4.49041 5.54546C4.25249 5.73485 4.03231 5.93561 3.8299 6.14773C3.62749 6.35985 3.52628 6.53409 3.52628 6.67046C3.52628 6.73864 3.54403 6.82386 3.57955 6.92614C3.61506 7.02841 3.64524 7.10606 3.6701 7.15909C3.69496 7.21212 3.74467 7.30303 3.81925 7.43182C3.89382 7.56061 3.93466 7.63258 3.94176 7.64773C4.48153 8.68561 5.09943 9.57576 5.79545 10.3182C6.49148 11.0606 7.32599 11.7197 8.29901 12.2955C8.31321 12.303 8.38068 12.3466 8.50142 12.4261C8.62216 12.5057 8.70739 12.5587 8.7571 12.5852C8.80682 12.6117 8.87962 12.6439 8.9755 12.6818C9.07138 12.7197 9.15128 12.7386 9.2152 12.7386C9.34304 12.7386 9.50639 12.6307 9.70526 12.4148C9.90412 12.1989 10.0923 11.964 10.2699 11.7102C10.4474 11.4564 10.6428 11.2216 10.8558 11.0057C11.0689 10.7898 11.2464 10.6818 11.3885 10.6818C11.4879 10.6818 11.5891 10.7083 11.6921 10.7614C11.7951 10.8144 11.9212 10.8958 12.0703 11.0057C12.2195 11.1155 12.3082 11.1818 12.3366 11.2045C12.5142 11.3182 12.7042 11.4356 12.9066 11.5568C13.109 11.678 13.3345 11.8106 13.5831 11.9545C13.8317 12.0985 14.0234 12.2121 14.1584 12.2955C14.6555 12.5606 14.9254 12.7614 14.968 12.8977C14.9893 12.9508 15 13.0303 15 13.1364Z" fill="var(--color-text-white)" />
+                        </svg>
+                    </a>
+                    {{/HasPhoneNumberActivated}}
+
+                    {{#HasOtherLangs}}
+                    <div class="dropdown languages">
+                        <div class="dropdown-div" data-toggle="dropdown">
+                            <div class="current-lang">{{CurrentLang.IsoLang}}</div>
+                            <i class="las la-angle-down"></i>
+                        </div>
+                        <ul class="dropdown-menu">
+                            {{#Langs}}
+                            <li><a href="{{UrlLang}}" lang="{{IsoLang}}"><div class="flag">{{IsoLang}}</div></a></li>
+                            {{/Langs}}
+                        </ul>
+                    </div>
+                    {{/HasOtherLangs}}
+
+                    <div class="btn-close-contain">
+                        <i class="btn-close las la-times"></i>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="nav-mobile">
+                <ul class="menu menu-mobile">
+
+                    {{#HasBookingActivated}}
+                    <li class="principal-li disappear-1">
+                        <a class="principal-a" href="{{UrlOnlineBooking}}">{{ResourcesTemplate.Book}}</a>
+                    </li>
+                    {{/HasBookingActivated}}
+                    {{#MenuItems}}
+                    <li class="clic-sub-menu principal-li">
+                        <a class="principal-a" href="{{Url}}">{{Title}}</a>
+                        {{#SubMenuItems.0}}
+                        <ul class="sub-menu">
+                            {{/SubMenuItems.0}}
+                            {{#SubMenuItems}}
+                            <li class="secondary-li"><a class="under-menu" href="{{Url}}">{{Title}}</a></li>
+                            {{/SubMenuItems}}
+                            {{#SubMenuItems.0}}
+                        </ul>
+                        {{/SubMenuItems.0}}
+                    </li>
+                    {{/MenuItems}}
+                    {{#HasGroupesPrestations}}
+                    <li class="clic-sub-menu principal-li">
+                        <a class="principal-a" href="#">{{ResourcesTemplate.Offers_MenuTitle}}</a>
+                        <ul class="sub-menu">
+                            {{#ViewAllOffers}}
+                            <li class="secondary-li"><a class="under-menu" href="{{UrlOffers}}">{{ResourcesTemplate.SeeAllOurActivities}}</a> </li>
+                            {{/ViewAllOffers}}
+                            {{#GroupesPrestations}}
+                            <li class="secondary-li"><a class="under-menu" href="{{UrlGroupe}}">{{TitreGroupe}}</a></li>
+                            {{/GroupesPrestations}}
+                        </ul>
+                    </li>
+                    {{/HasGroupesPrestations}}
+                    {{^IsRestaurant}}
+                    {{^HasGroupesPrestations}}
+                    {{#HasPrestas}}
+                    {{#Prestations.1}}
+                    <li class="clic-sub-menu principal-li">
+                        <a class="principal-a" href="#">{{ResourcesTemplate.Offers_MenuTitle}}</a>
+                        <ul class="sub-menu">
+                            {{#ViewAllOffers}}
+                            <li class="secondary-li"><a class="under-menu" href="{{UrlOffers}}">{{ResourcesTemplate.SeeAllOurActivities}}</a> </li>
+                            {{/ViewAllOffers}}
+                            {{#Prestations}}
+                            <li class="secondary-li"><a class="under-menu" href="{{UrlPrestaTemplate}}">{{TitrePresta}}</a></li>
+                            {{/Prestations}}
+                        </ul>
+                    </li>
+                    {{/Prestations.1}}
+                    {{^Prestations.1}}
+                    <li class="principal-li">
+                        <a class="principal-a" href="{{Prestations.0.UrlPrestaTemplate}}">{{ResourcesTemplate.Offers_MenuTitle}}</a>
+                    </li>
+                    {{/Prestations.1}}
+                    {{/HasPrestas}}
+                    {{/HasGroupesPrestations}}
+                    {{/IsRestaurant}}
+                    {{#IsRestaurant}}
+                    {{#HasPrestas}}
+                    {{#Prestations.0}}
+                    <li class="principal-li">
+                        <a class="principal-a" href="{{UrlPrestaTemplate}}">{{ResourcesTemplate.CarteMenus}}</a>
+                    </li>
+                    {{/Prestations.0}}
+                    {{/HasPrestas}}
+                    {{/IsRestaurant}}
+                    {{#HasSpecialOffers}}
+                    <li class="principal-li">
+                        <a class="principal-a" href="{{UrlSpecialOffers}}">{{ResourcesTemplate.pageMenuTitle_special-offers}}</a>
+                    </li>
+                    {{/HasSpecialOffers}}
+                    {{#HasBookingActivated}}
+                    {{#HasGiftsActivated}}
+                    <li class="principal-li">
+                        <a class="principal-a" href="{{UrlGifts}}">{{ResourcesTemplate.GiftsTitle}}</a>
+                    </li>
+                    {{/HasGiftsActivated}}
+                    {{/HasBookingActivated}}
+                    {{#HasNews}}
+                    <li class="principal-li">
+                        <a class="principal-a" href="{{UrlNews}}">{{ResourcesTemplate.pageMenuTitle_news}}</a>
+                    </li>
+                    {{/HasNews}}
+                    {{#HasRecommandations}}
+                    <li class="principal-li">
+                        <a class="principal-a" href="{{UrlAround}}">{{ResourcesTemplate.pageMenuTitle_around}}</a>
+                    </li>
+                    {{/HasRecommandations}}
+                    {{#FeaturedPage}}
+                    <li class="principal-li">
+                        <a class="principal-a" href="{{UrlPageTemplate}}">{{TitlePage}}</a>
+                    </li>
+                    {{/FeaturedPage}}
+                    <li class="principal-li disappear-1">
+                        <a class="principal-a" href="{{UrlContact}}">{{ResourcesTemplate.Contact}}</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            {{#HasSocialNetworks}}
+            <div class="social-medias-header">
+                {{#TikTok}}<a href="{{TikTok}}" target="_blank"><i class="fab fa-tiktok"></i></a><span class="trait-vertical"></span>{{/TikTok}}
+                {{#Facebook}}<a href="{{Facebook}}" target="_blank"><i class="lab la-facebook-f"></i></a><span class="trait-vertical"></span>{{/Facebook}}
+                {{#Twitter}}<a href="{{Twitter}}" target="_blank"><i class="lab la-twitter"></i></a><span class="trait-vertical"></span>{{/Twitter}}
+                {{#Pinterest}}<a href="{{Pinterest}}" target="_blank"><i class="lab la-pinterest"></i></a><span class="trait-vertical"></span>{{/Pinterest}}
+                {{#Youtube}}<a href="{{Youtube}}" target="_blank"><i class="lab la-youtube"></i></a><span class="trait-vertical"></span>{{/Youtube}}
+                {{#Instagram}}<a href="{{Instagram}}" target="_blank"><i class="lab la-instagram"></i></a><span class="trait-vertical"></span>{{/Instagram}}
+                {{#Vimeo}}<a href="{{Vimeo}}" target="_blank"><i class="lab la-vimeo"></i></a><span class="trait-vertical"></span>{{/Vimeo}}
+                {{#Linkedin}}<a href="{{Linkedin}}" target="_blank"><i class="lab la-linkedin-in"></i></a><span class="trait-vertical"></span>{{/Linkedin}}
+            </div>
+            {{/HasSocialNetworks}}
+        </div>
+    </div>
+</header>
+{{/Header}}
+
+{{< Footer}}
+{{#HasAlcoolWarning}}
+<div class="alcool-warning">
+    <span>{{ResourcesTemplate.AlcoolWarning}}</span>
+</div>
+{{/HasAlcoolWarning}}
+
+<footer class="section-footer">
+    <div class="content-section-2">
+
+        {{#HasSocialNetworks}}
+        <div class="social-medias-contain">
+            <span>{{ResourcesTemplate.FollowUsOn}}</span>
+
+            <div class="social-medias-footer">
+                {{#TikTok}}<a href="{{TikTok}}" target="_blank"><i class="fab fa-tiktok"></i></a>{{/TikTok}}
+                {{#Facebook}}<a href="{{Facebook}}" target="_blank"><i class="lab la-facebook-f"></i></a>{{/Facebook}}
+                {{#Twitter}}<a href="{{Twitter}}" target="_blank"><i class="lab la-twitter"></i></a>{{/Twitter}}
+                {{#Pinterest}}<a href="{{Pinterest}}" target="_blank"><i class="lab la-pinterest"></i></a>{{/Pinterest}}
+                {{#Youtube}}<a href="{{Youtube}}" target="_blank"><i class="lab la-youtube"></i></a>{{/Youtube}}
+                {{#Instagram}}<a href="{{Instagram}}" target="_blank"><i class="lab la-instagram"></i></a>{{/Instagram}}
+                {{#Vimeo}}<a href="{{Vimeo}}" target="_blank"><i class="lab la-vimeo"></i></a>{{/Vimeo}}
+                {{#Linkedin}}<a href="{{Linkedin}}" target="_blank"><i class="lab la-linkedin-in"></i></a>{{/Linkedin}}
+            </div>
+        </div>
+        {{/HasSocialNetworks}}
+
+        <div class="contact-and-legal-cgv-copy">
+            <div class="footer-title">
+                <a class="logo-footer {{^HasLogo}} logo-text{{/HasLogo}}" href="{{UrlRoot}}">
+                    {{#HasLogo}}<img src="{{LogoUrl}}" alt="{{CustomTitle}}">{{/HasLogo}}
+                    {{^HasLogo}}
+                    <div class="title-subtitle-footer">
+                        <span class="subtitle">{{CustomTypeOi}}</span>
+                        <span class="title">{{CustomTitle}}</span>
+                    </div>
+                    {{/HasLogo}}
+                </a>
+            </div>
+
+            <div class="contacts-footer">
+                <span>
+                    {{AddressLine}},
+                    {{#ComplementAdresse}}
+                    {{ComplementAdresse}},
+                    {{/ComplementAdresse}}
+                    {{#DistributionSpeciale}}
+                    {{DistributionSpeciale}},
+                    {{/DistributionSpeciale}}
+                    {{PostalCode}} {{City}}, {{Country}}
+                </span>
+
+                {{#HasPhoneNumberActivated}}
+                <a href="tel:{{PhoneNumber}}">{{PhoneNumber}}</a>
+                {{/HasPhoneNumberActivated}}
+
+                {{#HasMobilePhoneNumberActivated}}
+                <a href="tel:{{MobilePhoneNumber}}">{{MobilePhoneNumber}}</a>
+                {{/HasMobilePhoneNumberActivated}}
+            </div>
+
+            <div class="legal-cgv-and-copy">
+                <a href="{{UrlLegalNotice}}">{{ResourcesTemplate.pageMenuTitle_legal-notice}}</a>
+
+                <a href="{{UrlTermsOfSales}}">{{ResourcesTemplate.pageMenuTitle_terms-of-sales}}</a>
+
+                <div class="footer-copyright">
+                    <p class="copyright">
+                        {{ResourcesTemplate.Copyright}} {{CustomTitle}}
+                        <span class="trait-vertical">|</span>
+                        {{ResourcesTemplate.PoweredBy}} <a href="http://www.elloha.com/fr/" target="_blank"><img src="https://static.elloha.com/webgen/img/elloha.png" alt=" "></a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+{{#HasPartners}}
+<div class="partners">
+    {{#Partners}}
+    <a href="{{UrlPartner}}" target="_blank"><img src="{{#PhotoPartner}}{{UrlMedias}}/300x200/{{IdMedia}}/{{FileNamePhoto}}{{/PhotoPartner}}" alt="{{TitlePartner}}"></a>
+    {{/Partners}}
+</div>
+{{/HasPartners}}
+
+<div class="scroll-holder text-center">
+    <a href="javascript:" id="scroll-to-top"><i class="las la-arrow-down"></i></a>
+</div>
+{{/Footer}}

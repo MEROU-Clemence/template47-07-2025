@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="{{CurrentLang.IsoLang}}" culture="{{CurrentLang.CultureLang}}">
+<head>
+    <title>{{ResourcesTemplate.Around}} - {{CustomTitle}} - {{City}} - {{Country}}</title>
+    <meta name="description" content="{{SubtitleAround}}">
+    {{>CommonMetaTags}}
+    <link rel="canonical" href="{{UrlAround}}" />
+    <meta property="og:url" content="{{UrlAround}}" />
+    <meta property="og:title" content="{{ResourcesTemplate.Around}}" />
+    <meta property="og:image" content="{{#Photos.0}}{{UrlMedias}}/crop-300x200/{{IdMedia}}/{{FileNamePhoto}}{{/Photos.0}}" />
+    <meta property="og:description" content="{{SubtitleAround}}" />
+    {{>FaviconTags}}
+    {{>CommonStylesheets}}
+</head>
+<body>
+    {{{ScriptAnalytics}}}
+    {{{GoogleTagManagerBody}}}
+    {{>Header}}
+
+    <main>
+        <!-- SECTION BANNER -->
+        <section class="section-banner-contain">
+            <div class="section-banner">
+                <div class="content-section">
+
+                    <h1>{{ResourcesTemplate.pageMenuTitle_around}}</h1>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION AROUND -->
+        <section class="section">
+            <div class="content-section">
+
+                <div class="around-items-w around-big-contain">
+                    {{#OisAssocied}}
+                    <div class="around-contain-and-opinion">
+                        <div class="grid-item around-contain bg-img" style="background-image: url({{#PhotoOiAssocied}}{{UrlMedias}}/crop-600x450/{{IdMedia}}/{{FileNamePhoto}}{{/PhotoOiAssocied}}{{^PhotoOiAssocied}}https://static.elloha.com/webgen/img/around.jpg{{/PhotoOiAssocied}}); " data-id-type="{{IdTypeOiAssocied}}" data-type-label="{{TypeOiAssocied}}" data-lat="{{XOiAssocied}}" data-lng="{{YOiAssocied}}">
+                            <span class="around-item-type">{{TypeOiAssocied}}</span>
+
+                            <div class="infos-around">
+                                <div class="title-and-distance-around">
+                                    <h3 data-name>{{TitleOiAssocied}}</h3>
+
+                                    {{#DistanceOiAssocied}}
+                                    <div class="around-distance">
+                                        <i class="las la-map-marker"></i>{{ResourcesTemplate.At}} {{DistanceOiAssocied}} {{ResourcesTemplate.Km}} {{ResourcesTemplate.FromOurPlace}}
+                                    </div>
+                                    {{/DistanceOiAssocied}}
+                                </div>
+
+                                <div class="around-item-content-w">
+                                    <div class="text-description">{{DescriptionOiAssocied}}</div>
+
+                                    <div class="link-to-see see-all">{{ResourcesTemplate.ReadMore}}</div>
+                                    <div class="link-to-see see-menos hidden">{{ResourcesTemplate.ShowLess}}</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="btn-around {{^TextOpinion}}no-opinion{{/TextOpinion}}">
+                            <div class="comment-item-w">
+                                <div class="icon-to-see icon-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="33" height="3" viewBox="0 0 33 3" fill="none">
+                                        <path d="M0 1.5H33" stroke="black" stroke-width="2" />
+                                    </svg>
+                                    {{ResourcesTemplate.WeRecommendIt}}
+                                </div>
+                                <div class="icon-to-see icon-menos hidden">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="33" height="3" viewBox="0 0 33 3" fill="none">
+                                        <path d="M0 1.5H33" stroke="black" stroke-width="2" />
+                                    </svg>
+                                    {{ResourcesTemplate.WeRecommendIt}}
+                                </div>
+                                <div class="text-opinion d-none">{{TextOpinion}}</div>
+                            </div>
+                        </div>
+                    </div>
+                    {{/OisAssocied}}
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION MAP -->
+        <section class="section section-map-around">
+            <div class="content-section">
+
+                <h2>{{ResourcesTemplate.ThingsToDoArea}}</h2>
+
+                <div class="map-and-btn">
+                    <div id="applemapkit" class="fullwidth-mapkit" data-lat="{{X}}" data-lng="{{Y}}" data-string="{{CustomTitle}}, {{AddressLine}}, {{PostalCode}}, {{City}}, {{Country}}.">
+                        <div id="mapApple"></div>
+                    </div>
+
+                    <div class="btn external-map" data-action="external-map">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="23" viewBox="0 0 27 23" fill="none">
+                            <path d="M6.08887 6.9834C6.21919 7.47369 6.39744 7.95179 6.5918 8.39746V8.39844C6.71585 8.68137 6.85314 8.96763 7 9.25488V20.2578L1.36133 22.4541C0.929285 22.6217 0.500234 22.3074 0.5 21.9043V9.55664C0.500054 9.32459 0.646864 9.1017 0.891602 9.00488L0.890625 9.00391L6.08887 6.9834ZM17.5 22.335L9.5 20.1104V13.2041C9.92446 13.7838 10.333 14.3154 10.6914 14.7666L11.248 15.4551C12.3728 16.8212 14.4552 16.8639 15.6396 15.583L15.752 15.4551C16.204 14.9047 16.8335 14.1143 17.5 13.2041V22.335ZM25.6387 6.37988C26.0708 6.21231 26.5 6.52744 26.5 6.93066V19.2773C26.5 19.5095 26.3513 19.7323 26.1064 19.8291L20 22.2041V9.25488C20.1435 8.97424 20.2767 8.69455 20.3984 8.41797L25.6387 6.37988ZM13.5 0.5C16.3448 0.5 18.625 2.73781 18.625 5.47168C18.6249 5.99288 18.4419 6.66276 18.1074 7.43359C17.7767 8.19589 17.3162 9.01718 16.8018 9.8291C15.7732 11.4525 14.5544 12.9997 13.8076 13.9072C13.6454 14.1039 13.3492 14.1003 13.1943 13.9102L13.1924 13.9082L12.5537 13.1162C11.8479 12.2219 10.9697 11.0467 10.1982 9.8291C9.6838 9.01718 9.22334 8.19589 8.89258 7.43359C8.55812 6.66276 8.37506 5.99288 8.375 5.47168C8.375 2.73781 10.6552 0.5 13.5 0.5ZM13.5 2.7832C12.8745 2.7832 12.2716 3.02478 11.8252 3.45898C11.3786 3.89357 11.1251 4.48584 11.125 5.10645C11.125 5.72725 11.3784 6.32023 11.8252 6.75488C12.2716 7.18909 12.8745 7.43066 13.5 7.43066C14.1255 7.43066 14.7284 7.18909 15.1748 6.75488C15.6216 6.32023 15.875 5.72725 15.875 5.10645C15.8749 4.48584 15.6214 3.89357 15.1748 3.45898C14.7284 3.02478 14.1255 2.7832 13.5 2.7832Z" fill="white" stroke="#F7F7F7" />
+                        </svg>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    {{>Footer}}
+    {{>CommonScripts}}
+    
+</body>
+</html>

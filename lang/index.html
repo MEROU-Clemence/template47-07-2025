@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="{{CurrentLang.IsoLang}}" culture="{{CurrentLang.CultureLang}}">
+<head>
+    <title>{{CustomTitle}} - {{City}} - {{Country}}</title>
+    <meta name="description" content="{{Descriptions.0.DescLength150}}">
+    {{>CommonMetaTags}}
+    <link rel="canonical" href="{{UrlRoot}}" />
+    <meta property="og:url" content="{{UrlRoot}}" />
+    <meta property="og:title" content="{{CustomTitle}}" />
+    <meta property="og:image" content="{{#Photos.0}}{{UrlMedias}}/crop-300x200/{{IdMedia}}/{{FileNamePhoto}}{{/Photos.0}}" />
+    <meta property="og:description" content="{{Descriptions.0.DescLength150}}" />
+    {{>FaviconTags}}
+    {{>CommonStylesheets}}
+    <link rel="stylesheet" href="https://static.elloha.com/webgen/css/newcookieconsent.css">
+    {{#HasBookingActivated}}{{>ScriptCalendarClick}}{{/HasBookingActivated}}
+</head>
+<body>
+    {{{ScriptAnalytics}}}
+    {{{GoogleTagManagerBody}}}
+    {{>Header}}
+
+    <main>
+        <!-- SECTION WIDGET BE -->
+        <section class="section-widget-be">
+
+            <div class="title-and-widget-resa">
+                <div class="principal-title">
+                    <span>{{CustomTypeOi}}</span>
+
+                    <h1>{{CustomTitle}}</h1>
+                </div>
+
+                <div class="widget-be-img bg-img" style="background-image: url({{#Photos.0}}{{UrlMedias}}/crop-1600x800/{{IdMedia}}/{{FileNamePhoto}}{{/Photos.0}});" draggable="false">
+                    <div class="opacity">
+
+                        {{#HasBookingActivated}}
+                        <div id="section-BE" class="section-BE-home">
+                            <div class="check-availability">
+                                <div class="rounded-box">
+                                    {{>Widget-BE}}
+                                    {{>Widget-BE-secure}}
+                                </div>
+                            </div>
+                        </div>
+                        {{/HasBookingActivated}}
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SECTION PRESENTATION -->
+        <section class="section section-presentation">
+            <div class="content-section">
+
+                <h2>{{Descriptions.0.TitleDesc}}</h2>
+
+                <div class="descrip-big-contain">
+                    <div class="line-descrip"></div>
+
+                    <h3>{{ResourcesTemplate.About}}</h3>
+
+                    <div class="description">{{{Descriptions.0.LibelleDescHtml}}}</div>
+
+                    {{#DisplayUserInfos}}
+                    <strong class="infos-user">- {{NameUser}}{{#FonctionUser}}, {{FonctionUser}}{{/FonctionUser}}</strong>
+                    {{/DisplayUserInfos}}
+                </div>
+
+            </div>
+        </section>
+
+        {{#HasPrestas}}
+        <!-- SECTION PRESTAS/OFFRES -->
+        <section class="section section-prestas section-prestas-home">
+            <div class="content-section">
+
+                <div class="section-title">
+                    <h2>
+                        {{^IsRestaurant}}{{ResourcesTemplate.Offers_OurOffers}}{{/IsRestaurant}}
+                        {{#IsRestaurant}}{{ResourcesTemplate.CarteMenus}}{{/IsRestaurant}}
+                    </h2>
+
+                    <div class="links-section">
+                        <a class="link-with-name" href="{{UrlOffers}}" itemprop="url">{{ResourcesTemplate.AllOffers}}</a>
+                        <a class="link-page-global" href="{{UrlOffers}}" itemprop="url"><i class="las la-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="owl-carousel owl-theme slider-prestas">
+                    {{#Prestations}}
+                    <div class="presta-contain bg-img card-evolving" style="background-image: url({{#PhotosPresta.0}}{{UrlMedias}}/crop-400x400/{{IdMedia}}/{{FileNamePhoto}}{{/PhotosPresta.0}}{{^PhotosPresta.0}}{{#Photos.2}}{{UrlMedias}}/crop-400x400/{{IdMedia}}/{{FileNamePhoto}}{{/Photos.2}}{{/PhotosPresta.0}}); ">
+                        <div class="infos-presta">
+                            <div class="title-and-price-presta">
+                                <h3>{{TitrePresta}}</h3>
+
+                                {{#MinPricePresta}}
+                                <div class="saw-prices">
+                                    <span>{{ResourcesTemplate.PriceFrom}}</span>
+                                    <strong>{{MinPricePresta}}{{CurrencySymbol}}</strong>
+                                </div>
+                                {{/MinPricePresta}}
+                            </div>
+
+                            <a href="{{UrlPrestaTemplate}}" class="line-and-discover">
+                                <span class="line-presta"></span>
+
+                                <div>{{ResourcesTemplate.discover}}</div>
+                            </a>
+                        </div>
+                    </div>
+                    {{/Prestations}}
+                </div>
+
+                <div class="before-after">
+                    <span>{{ResourcesTemplate.Before}}</span>
+
+                    <span>{{ResourcesTemplate.After}}</span>
+                </div>
+
+            </div>
+        </section>
+        {{/HasPrestas}}
+
+        <!-- SECTION GALERIE + HORAIRES + MAP -->
+        <section class="section section-gallery-hours-and-map">
+            <div class="content-section">
+
+                <!-- SECTION GALERIE -->
+                <div class="owl-carousel owl-theme slider-gallery">
+                    {{#Photos}}
+                    <div class="img-gallery-and-legend card-evolving">
+                        <div class="img-gallery bg-img" style="background-image: url({{UrlMedias}}/crop-850x700/{{IdMedia}}/{{FileNamePhoto}})" alt="{{NamePhoto}}-galerie">
+                            <div class="opacity-2">
+                                {{#NamePhoto}}<span class="legend">{{NamePhoto}}</span>{{/NamePhoto}}
+                            </div>
+                        </div>
+                    </div>
+                    {{/Photos}}
+                </div>
+
+                <!-- SECTION HORAIRES -->
+                <div class="hours-and-map">
+                    <div class="hours-contain card-evolving">
+                        <h4>{{ResourcesTemplate.OpeningHours2}}</h4>
+
+                        <div class="all-hours">
+                            {{#Openings}}
+                            <div class="text-infos-hours">
+                                <div class="day-hours">{{DayLabel}}</div>
+
+                                <div class="separation-hours"></div>
+
+                                <div class="hours-hours">
+                                    {{#IsClosed}}
+                                    <div class="closed">{{ResourcesTemplate.Closed}}</div>
+                                    {{/IsClosed}}
+
+                                    {{^IsClosed}}{{#HasBreak}}
+                                    <div class="hours-with-break">
+                                        {{StartHourBeforeBreak}} - {{EndHourBeforeBreak}} / {{StartHourAfterBreak}} - {{EndHourAfterBreak}}
+                                    </div>
+                                    {{/HasBreak}}{{/IsClosed}}
+
+                                    {{^IsClosed}}{{^HasBreak}}
+                                    <div class="hours-solo">{{StartHour}} - {{EndHour}}</div>
+                                    {{/HasBreak}}{{/IsClosed}}
+                                </div>
+                            </div>
+                            {{/Openings}}
+                        </div>
+
+                        {{#IsRestaurant}}
+                        <!-- SECTION MENU RESTO -->
+                        <div class="infos-resto-contain">
+                            <div class="section-infos-2">
+                                <strong>{{ResourcesTemplate.OurFood}} : </strong>{{RestaurantType}}
+                                ({{#cookingTypes}}{{LibelleService}}<span class="separator-cuisine">, </span>{{/cookingTypes}})
+                            </div>
+
+                            {{#NbCutlery}}
+                            <div class="section-infos-2">
+                                <strong>{{ResourcesTemplate.MaxCapacity}}</strong>
+                                {{NbCutlery}} {{ResourcesTemplate.Seats}}{{#NbCutleryTerrasse}}, {{ResourcesTemplate.Including}} {{NbCutleryTerrasse}} {{ResourcesTemplate.OutCutlery}}{{/NbCutleryTerrasse}}
+                            </div>
+                            {{/NbCutlery}}
+
+                            {{#NbRooms}}
+                            <div class="section-infos-2">
+                                <strong>{{NbRooms}} {{ResourcesTemplate.Halls}}{{#NbRoomsClim}}, {{ResourcesTemplate.Including}} {{NbRoomsClim}} {{ResourcesTemplate.Heated(s)}}{{/NbRoomsClim}} : </strong>
+                                {{#DescRoom}}{{DescRoom}}{{/DescRoom}}
+                            </div>
+                            {{/NbRooms}}
+
+                            {{#NbMeetingRooms}}
+                            <div class="section-infos-2">
+                                <strong>{{NbMeetingRooms}} {{ResourcesTemplate.MeetingRooms}} : </strong>
+                                {{#NbCapaMax}}{{ResourcesTemplate.MaxCapacity}} {{NbCapaMax}} {{ResourcesTemplate.CapacityPersons}}{{/NbCapaMax}}
+                            </div>
+                            {{/NbMeetingRooms}}
+                        </div>
+                        {{/IsRestaurant}}
+                    </div>
+
+                    <!-- SECTION MAP -->
+                    <div class="section-map {{#IsRestaurant}}map-for-resto{{/IsRestaurant}} card-evolving">
+                        <div class="infos-address">
+                            <h4>{{ResourcesTemplate.WhereFindUs}}</h4>
+
+                            <div class="address-line-map">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="13" viewBox="0 0 10 13" fill="none">
+                                    <path d="M5 0C6.32608 0 7.59785 0.525327 8.53553 1.46041C9.47322 2.3955 10 3.66375 10 4.98617C10 7.09314 8.51538 9.38933 5.58462 11.8993C5.42165 12.0389 5.21388 12.1156 4.99904 12.1154C4.7842 12.1152 4.57656 12.0382 4.41385 11.8983L4.22 11.7305C1.41897 9.28603 0 7.04609 0 4.98617C0 3.66375 0.526784 2.3955 1.46447 1.46041C2.40215 0.525327 3.67392 0 5 0ZM5 3.06841C4.48997 3.06841 3.82219 3.27046 3.46154 3.63011C3.10089 3.98976 2.89828 4.47755 2.89828 4.98617C2.89828 5.49479 3.10089 5.98257 3.46154 6.34222C3.82219 6.70187 4.48997 6.90392 5 6.90392C5.51003 6.90392 6.17781 6.70187 6.53846 6.34222C6.89911 5.98257 7.10172 5.49479 7.10172 4.98617C7.10172 4.47755 6.89911 3.98976 6.53846 3.63011C6.17781 3.27046 5.51003 3.06841 5 3.06841Z" fill="#1F1F1F" />
+                                </svg>
+
+                                <span>
+                                    {{AddressLine}},
+                                    {{#ComplementAdresse}}
+                                    {{ComplementAdresse}},
+                                    {{/ComplementAdresse}}
+                                    {{#DistributionSpeciale}}
+                                    {{DistributionSpeciale}},
+                                    {{/DistributionSpeciale}}
+                                    {{PostalCode}} {{City}}, {{Country}}
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="map-and-btn">
+                            <div id="applemapkit" class="fullwidth-mapkit">
+                                <div id="mapApple"></div>
+                            </div>
+
+                            <div class="btn external-map" data-action="external-map">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="27" height="23" viewBox="0 0 27 23" fill="none">
+                                    <path d="M6.08887 6.9834C6.21919 7.47369 6.39744 7.95179 6.5918 8.39746V8.39844C6.71585 8.68137 6.85314 8.96763 7 9.25488V20.2578L1.36133 22.4541C0.929285 22.6217 0.500234 22.3074 0.5 21.9043V9.55664C0.500054 9.32459 0.646864 9.1017 0.891602 9.00488L0.890625 9.00391L6.08887 6.9834ZM17.5 22.335L9.5 20.1104V13.2041C9.92446 13.7838 10.333 14.3154 10.6914 14.7666L11.248 15.4551C12.3728 16.8212 14.4552 16.8639 15.6396 15.583L15.752 15.4551C16.204 14.9047 16.8335 14.1143 17.5 13.2041V22.335ZM25.6387 6.37988C26.0708 6.21231 26.5 6.52744 26.5 6.93066V19.2773C26.5 19.5095 26.3513 19.7323 26.1064 19.8291L20 22.2041V9.25488C20.1435 8.97424 20.2767 8.69455 20.3984 8.41797L25.6387 6.37988ZM13.5 0.5C16.3448 0.5 18.625 2.73781 18.625 5.47168C18.6249 5.99288 18.4419 6.66276 18.1074 7.43359C17.7767 8.19589 17.3162 9.01718 16.8018 9.8291C15.7732 11.4525 14.5544 12.9997 13.8076 13.9072C13.6454 14.1039 13.3492 14.1003 13.1943 13.9102L13.1924 13.9082L12.5537 13.1162C11.8479 12.2219 10.9697 11.0467 10.1982 9.8291C9.6838 9.01718 9.22334 8.19589 8.89258 7.43359C8.55812 6.66276 8.37506 5.99288 8.375 5.47168C8.375 2.73781 10.6552 0.5 13.5 0.5ZM13.5 2.7832C12.8745 2.7832 12.2716 3.02478 11.8252 3.45898C11.3786 3.89357 11.1251 4.48584 11.125 5.10645C11.125 5.72725 11.3784 6.32023 11.8252 6.75488C12.2716 7.18909 12.8745 7.43066 13.5 7.43066C14.1255 7.43066 14.7284 7.18909 15.1748 6.75488C15.6216 6.32023 15.875 5.72725 15.875 5.10645C15.8749 4.48584 15.6214 3.89357 15.1748 3.45898C14.7284 3.02478 14.1255 2.7832 13.5 2.7832Z" fill="white" stroke="#F7F7F7" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        {{#HasSCEA}}
+        <!-- SECTION SCEA -->
+        <section class="section section-scea">
+            <div class="content-section">
+
+                <h2 class="scea-sentence">{{ResourcesTemplate.MakeTheMostForVisit}}</h2>
+
+                <div class="scea-contain">
+                    <h3>{{ResourcesTemplate.OurServices}}</h3>
+
+                    <div class="options-scea">
+                        {{#SCEA}}
+                        <div class="scea-line-libelle">
+                            <div class="trait-scea"></div>
+                            <span>{{LibelleService}}</span>
+                        </div>
+                        {{/SCEA}}
+
+                        <div id="seeMore1" class="more-less-btn-contain">
+                            <a href="#" class="more-less-btn">+ {{ResourcesTemplate.ToSeeMore}}</a>
+                        </div>
+                        <div id="seeLess1" class="more-less-btn-contain">
+                            <a href="#" class="more-less-btn">- {{ResourcesTemplate.ToSeeLess}}</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        {{/HasSCEA}}
+
+        {{#HasHomeVideoActivated}}
+        <!-- SECTION VIDEO -->
+        <section class="section-video-home">
+            <div class="rounded-box" id="player"></div>
+            <input type="hidden" value="{{HomeVideoId}}" id="YoutubeVideoId" />
+        </section>
+        {{/HasHomeVideoActivated}}
+
+        {{#HasSpecialOffers}}
+        <!-- SECTION OFFRES SPECIALES -->
+        <section class="section section-special-offers">
+            <div class="content-section">
+
+                <div class="section-title">
+                    <h2>{{ResourcesTemplate.ExclusivePromotions}}</h2>
+
+                    <div class="links-section">
+                        <a class="link-with-name" href="{{UrlSpecialOffers}}" itemprop="url">{{ResourcesTemplate.AllPromotions}}</a>
+                        <a class="link-page-global" href="{{UrlSpecialOffers}}" itemprop="url"><i class="las la-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="owl-carousel owl-theme slider-special-offers">
+                    {{#SpecialOffers}}
+                    <div class="presta-contain-special-offers card-evolving">
+                        <div class="title-price-and-avaiability">
+                            <div class="title-and-price-special-offer">
+                                <h3>{{TitleSpecialOffer}}</h3>
+
+                                {{#AmountPromo}}
+                                <span class="presta-price-special-offers">{{SignPromo}}{{AmountPromo}}{{UnitPromo}}</span>
+                                {{/AmountPromo}}
+                            </div>
+
+                            <div class="prestas-valid">{{ResourcesTemplate.ValidFor}}: {{#PrestasSpecialOfferList}}{{TitrePresta}}<span class="separator">,</span>{{/PrestasSpecialOfferList}}</div>
+                        </div>
+
+                        <img class="bg-img" src="{{#FirstPhotoSpecialOffer}}{{UrlMedias}}/crop-600x200/{{IdMedia}}/{{FileNamePhoto}}{{/FirstPhotoSpecialOffer}}{{^FirstPhotoSpecialOffer}}https://static.elloha.com/webgen/img/special-offer.png{{/FirstPhotoSpecialOffer}}" alt="{{NamePhoto}}-special-offer">
+
+                        <div class="resa-and-date-special-offer">
+                            <a class="resa-special-offer" href="{{{UrlBECustom}}}/Search/Index/{{IdPubBe}}?idoi={{IdOi}}&searchFirstAvailableDates=1&culture={{CurrentLang.CultureLang}}&forcedTemplate={{UrlTemplateBE}}" itemprop="url">
+                                <div class="line-resa"></div>
+
+                                <div>{{ResourcesTemplate.Book}}</div>
+                            </a>
+
+                            <div class="dates-os-contain">
+                                {{^IsEarlyBirdOrLastMinute}}
+                                {{#DateFromSpecialOfferString}}
+                                <div class="date-os">{{ResourcesTemplate.DateFrom}}</div>
+                                <div class="date-os date-os-strong">{{DateFromSpecialOfferString}}</div>
+                                <div class="date-os">{{ResourcesTemplate.DateTo}} </div>
+                                {{/DateFromSpecialOfferString}}
+
+                                {{^DateFromSpecialOfferString}}
+                                {{#DateToSpecialOfferString}}
+                                <div class="date-os">{{ResourcesTemplate.OfferValidUntil}} </div>
+                                {{/DateToSpecialOfferString}}
+                                {{/DateFromSpecialOfferString}}
+
+                                {{#DateToSpecialOfferString}}
+                                <div class="date-os date-os-strong">{{DateToSpecialOfferString}}</div>
+                                {{/DateToSpecialOfferString}}
+
+                                <div class="date-os">{{DeadlineStringSpecialOffer}}</div>
+                                {{/IsEarlyBirdOrLastMinute}}
+
+                                {{#LastMinute}}
+                                <div class="date-os">{{ResourcesTemplate.RightNow}}</div>
+                                {{/LastMinute}}
+                                {{#EarlyBird}}
+                                <div class="date-os">{{ResourcesTemplate.BookEarly}}</div>
+                                {{/EarlyBird}}
+                                {{#MinStayStringSpecialOffer}}
+                                <div>{{MinStayStringSpecialOffer}}</div>
+                                {{/MinStayStringSpecialOffer}}
+                            </div>
+                        </div>
+                    </div>
+                    {{/SpecialOffers}}
+                </div>
+
+                <div class="before-after">
+                    <span>{{ResourcesTemplate.Before}}</span>
+
+                    <span>{{ResourcesTemplate.After}}</span>
+                </div>
+
+            </div>
+        </section>
+        {{/HasSpecialOffers}}
+
+        {{#HasReviewsBlocActivated}}
+        <!-- SECTION AVIS -->
+        <section class="section section-avis">
+            <div class="content-section">
+
+                <div class="owl-carousel owl-theme avis-slider">
+                    {{#HasTripAdvisorWidgetActivated}}
+                    <div class="tripadvisor card-evolving">
+                        <div id="TA_selfserveprop305" class="TA_selfserveprop">
+                            <ul id="heyZm1bjWr" class="TA_links TJXUQcKl6zhk">
+                                <li id="3USOaCl3wjK" class="Kfd0SDvr8">
+                                    <a target="_blank" href="https://www.tripadvisor.fr/"><img src="https://www.tripadvisor.fr/img/cdsi/img2/branding/150_logo-11900-2.png" class="lazyload" alt="TripAdvisor" /></a>
+                                </li>
+                            </ul>
+                        </div>
+                        <script async src="https://www.jscache.com/wejs?wtype=selfserveprop&amp;uniq=305&amp;locationId={{CodeTripAdvisor}}&amp;lang=fr&amp;rating=true&amp;nreviews=3&amp;writereviewlink=true&amp;popIdx=true&amp;iswide=true&amp;border=true&amp;display_version=2"></script>
+                    </div>
+                    {{/HasTripAdvisorWidgetActivated}}
+
+                    {{#HasBookingGuestsScoreActivated}}
+                    <div class="booking card-evolving">
+                        <div class="booking-widget content-white-bg">
+                            <div class="booking-logo">
+                                <img src="https://static.elloha.com/elloha/Images/logo-booking.png" alt="logo-booking">
+                            </div>
+                            <div class="booking-top">
+                                <div class="global-note-w">
+                                    <span id="GlobalNote" class="global-note">{{BookingGuestsReviewScore}}</span>
+                                </div>
+                                <div class="global-review-w">
+                                    <div class="global-review">{{BookingGuestsReviewScoreLabel}}</div>
+                                    <div class="experiences-lived">{{BookingGuestsReviewScoreCount}} {{ResourcesTemplate.LivedExperiences}}</div>
+                                </div>
+                            </div>
+                            <ul class="booking-scores">
+                                <li class="scrore mb-15">
+                                    <p class="f-open-sans f-size-14 d-block w-100-p m-bottom-10">
+                                        <i class="las la-broom"></i> {{ResourcesTemplate.Cleanliness}}
+                                        <span class="float-right" id="">{{BookingGuestsCleanScore}}</span>
+                                    </p>
+                                    <div class="note-bar-w w-100-p relative pos-relative">
+                                        <div class="note-bar back opacity-02 w-100-p"></div>
+                                        <div id="" class="note-bar front pos-absolute" data-score="{{BookingGuestsCleanScore}}"></div>
+                                    </div>
+                                </li>
+                                <li class="scrore mb-15">
+                                    <p class="f-open-sans f-size-14 d-block w-100-p m-bottom-10">
+                                        <i class="las la-map-marked-alt"></i> {{ResourcesTemplate.GeographicalLocation}}
+                                        <span class="float-right" id="">{{BookingGuestsLocationScore}}</span>
+                                    </p>
+                                    <div class="note-bar-w w-100-p relative pos-relative">
+                                        <div class="note-bar back opacity-02 w-100-p"></div>
+                                        <div id="" class="note-bar front pos-absolute" data-score="{{BookingGuestsLocationScore}}"></div>
+                                    </div>
+                                </li>
+                                <li class="scrore mb-15">
+                                    <p class="f-open-sans f-size-14 d-block w-100-p m-bottom-10">
+                                        <i class="las la-couch"></i> {{ResourcesTemplate.Comfort}}
+                                        <span class="float-right" id="">{{BookingGuestsComfortScore}}</span>
+                                    </p>
+                                    <div class="note-bar-w w-100-p relative pos-relative">
+                                        <div class="note-bar back opacity-02 w-100-p"></div>
+                                        <div id="" class="note-bar front pos-absolute" data-score="{{BookingGuestsComfortScore}}"></div>
+                                    </div>
+                                </li>
+                                <li class="scrore mb-15">
+                                    <p class="f-open-sans f-size-14 d-block w-100-p m-bottom-10">
+                                        <i class="las la-blender"></i> {{ResourcesTemplate.Facilities}}
+                                        <span class="float-right" id="">{{BookingGuestsFacilitiesScore}}</span>
+                                    </p>
+                                    <div class="note-bar-w w-100-p relative pos-relative">
+                                        <div class="note-bar back opacity-02 w-100-p"></div>
+                                        <div id="" class="note-bar front pos-absolute" data-score="{{BookingGuestsFacilitiesScore}}"></div>
+                                    </div>
+                                </li>
+                                <li class="scrore mb-15">
+                                    <p class="f-open-sans f-size-14 d-block w-100-p m-bottom-10">
+                                        <i class="las la-concierge-bell"></i> {{ResourcesTemplate.Staff}}
+                                        <span class="float-right" id="">{{BookingGuestsStaffScore}}</span>
+                                    </p>
+                                    <div class="note-bar-w w-100-p relative pos-relative">
+                                        <div class="note-bar back opacity-02 w-100-p"></div>
+                                        <div id="" class="note-bar front pos-absolute" data-score="{{BookingGuestsStaffScore}}"></div>
+                                    </div>
+                                </li>
+                                <li class="scrore mb-15">
+                                    <p class="f-open-sans f-size-14 d-block w-100-p m-bottom-10">
+                                        <i class="las la-money-bill-wave"></i> {{ResourcesTemplate.QualityPriceRatio}}
+                                        <span class="float-right" id="">{{BookingGuestsValueScore}}</span>
+                                    </p>
+                                    <div class="note-bar-w w-100-p relative pos-relative">
+                                        <div class="note-bar back opacity-02 w-100-p"></div>
+                                        <div id="" class="note-bar front pos-absolute" data-score="{{BookingGuestsValueScore}}"></div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    {{/HasBookingGuestsScoreActivated}}
+
+                    {{#HasFairGuestWidgetActivated}}
+                    <div class="fairguest card-evolving">
+                        <rc-fairguest-widget-pro id="{{FairGuestID}}" lang="fr-FR" />
+                        <script type="module">
+(async () => (await import('https://www.fairguest.com/api/v2/fairguest/widgets/{{FairGuestID}}/js')).load())();
+                        </script>
+                    </div>
+                    {{/HasFairGuestWidgetActivated}}
+                </div>
+
+                <div class="btn-contain">
+                    <a class="btn" href="{{UrlContact}}" itemprop="url">{{ResourcesTemplate.Contact2}}</a>
+                </div>
+
+            </div>
+        </section>
+        {{/HasReviewsBlocActivated}}
+
+        {{#HasNews}}
+        <!-- SECTION NEWS -->
+        <section class="section section-news">
+            <div class="content-section">
+
+                <div class="section-title">
+                    <h2>{{ResourcesTemplate.TheNews}}</h2>
+
+                    <div class="links-section">
+                        <a class="link-with-name" href="{{UrlNews}}" itemprop="url">{{ResourcesTemplate.AllNews}}</a>
+                        <a class="link-page-global" href="{{UrlNews}}" itemprop="url"><i class="las la-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="news-big-contain">
+                    <img class="bg-img card-evolving" src="https://static.elloha.com/webgen/img/news.jpg" alt="{{NamePhoto}}-news">
+
+                    <div class="infos-all-news">
+                        {{#NewsList.0}}
+                        <div class="infos-news active" id="news-1">
+                            <span class="date-news-home">{{DateNewsString}}</span>
+
+                            <div class="title-and-descrip-news">
+                                <h3>{{TitleNews}}</h3>
+
+                                {{#TextNews}}
+                                <div class="description-news">{{{TextNews}}}</div>
+                                {{/TextNews}}
+                            </div>
+                        </div>
+                        {{/NewsList.0}}
+                        {{#NewsList.1}}
+                        <div class="infos-news" id="news-2">
+                            <span class="date-news-home">{{DateNewsString}}</span>
+
+                            <div class="title-and-descrip-news">
+                                <h3>{{TitleNews}}</h3>
+
+                                {{#TextNews}}
+                                <div class="description-news">{{{TextNews}}}</div>
+                                {{/TextNews}}
+                            </div>
+                        </div>
+                        {{/NewsList.1}}
+                        {{#NewsList.2}}
+                        <div class="infos-news" id="news-3">
+                            <span class="date-news-home">{{DateNewsString}}</span>
+
+                            <div class="title-and-descrip-news">
+                                <h3>{{TitleNews}}</h3>
+
+                                {{#TextNews}}
+                                <div class="description-news">{{{TextNews}}}</div>
+                                {{/TextNews}}
+                            </div>
+                        </div>
+                        {{/NewsList.2}}
+                    </div>
+                </div>
+
+                <div class="count-contain">
+                    <div class="number active" data-target="news-1">1</div>
+
+                    <div class="number" data-target="news-2">2</div>
+
+                    <div class="number" data-target="news-3">3</div>
+                </div>
+
+            </div>
+        </section>
+        {{/HasNews}}
+
+        {{#HasInstagramActivated}}
+        <!-- SECTION INSTA -->
+        <section class="section section-insta">
+            <div class="content-section">
+
+                <div class="section-title">
+                    <h2>{{ResourcesTemplate.JoinUsOnInstagram}} !</h2>
+                </div>
+
+                <div class="bloc-IG-imgs">
+                    {{#InstagramMediasList.0}}
+                    <a href="{{Permalink}}" target="_blank" class="IG-bloc bg-img" style="background-image: url({{ThumbnailUrl}})"></a>
+                    {{/InstagramMediasList.0}}
+                    {{#InstagramMediasList.1}}
+                    <a href="{{Permalink}}" target="_blank" class="IG-bloc bg-img" style="background-image: url({{ThumbnailUrl}})"></a>
+                    {{/InstagramMediasList.1}}
+                    {{#InstagramMediasList.2}}
+                    <a href="{{Permalink}}" target="_blank" class="IG-bloc bg-img appear-1" style="background-image: url({{ThumbnailUrl}})"></a>
+                    {{/InstagramMediasList.2}}
+                    {{#InstagramMediasList.3}}
+                    <a href="{{Permalink}}" target="_blank" class="IG-bloc bg-img appear-2" style="background-image: url({{ThumbnailUrl}})"></a>
+                    {{/InstagramMediasList.3}}
+                </div>
+
+                {{#Instagram}}
+                <div class="link-section-contain">
+                    <div class="links-section">
+                        <a class="link-with-name" href="{{Instagram}}" target="_blank">{{ResourcesTemplate.FollowUs2}}</a>
+                        <a class="link-page-global" href="{{Instagram}}" target="_blank"><i class="las la-arrow-right"></i></a>
+                    </div>
+                </div>
+                {{/Instagram}}
+
+            </div>
+        </section>
+        {{/HasInstagramActivated}}
+
+        {{#HasCalendarActivated}}
+        <!-- SECTION CALENDRIER -->
+        <section class="section section-calendar-home">
+            <div class="content-section">
+
+                <div class="calendars">
+                    <div class="avail-calendar-w">
+                        <div class="calendar-container">
+                            <div id="datepicker2"></div>
+                        </div>
+                    </div>
+                    <div class="calendar_status">
+                        <div>
+                            <div class="green-dispo">-</div>
+                            <span>{{ResourcesTemplate.Available}}</span>
+                        </div>
+                        <div>
+                            <div class="red-no-dispo">-</div>
+                            <span class="not-available">{{ResourcesTemplate.NotAvailable}}</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        {{/HasCalendarActivated}}
+
+        {{#HasNewsletterActivated}}
+        <!-- SECTION NEWSLETTER -->
+        <div class="section-newsletter">
+            <div class="bg-img" style="background: url({{Url}}/img/newsletter.jpg) no-repeat center; background-size: cover !important;">
+                <div class="newsletter-content">
+
+                    <div class="section-title-newsletter">
+                        <h4>{{ResourcesTemplate.SubscribeToOurNewsletter}}</h4>
+
+                        <span>{{ResourcesTemplate.NewsletterToHaveMore}}</span>
+                    </div>
+
+                    <form id="Nl-form-footer" action="" method="GET" class="form-inline form-newsletter">
+                        <button id="Nl-footer-submit" class="pull-right" type="button">{{ResourcesTemplate.Subscribe3}}</button>
+                        <div class="hp">
+                            <label>Si vous �tes un humain, laissez ce champ vide</label>
+                            <input type="text" name="comment" id="Hp-footer">
+                        </div>
+                        <input id="Nl-footer-email" name="Nl-footer-email" type="email" placeholder="{{ResourcesTemplate.YourEmailAddress}}" class="form-control" data-error="{{ResourcesTemplate.EmailError}}" required>
+                        <p id="Nl-footer-result" class="form-result hidden"></p>
+
+                        <div id="blockCaptcha" class="d-none hcaptcha"> </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+        {{/HasNewsletterActivated}}
+    </main>
+
+    {{>Footer}}
+    {{>CommonScripts}}
+    {{>Cookies}}
+
+</body>
+
+</html>
